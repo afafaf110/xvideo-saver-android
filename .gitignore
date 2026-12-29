@@ -1,0 +1,32 @@
+# Build outputs
+build/
+*.apk
+*.ap_
+*.dex
+*.jar
+*.class
+*.idsig
+
+# Signing keys & secrets (never commit!)
+*.p12
+*.jks
+*.keystore
+*.pem
+*.key
+pass.txt
+
+# Local databases & runtime files
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+
+# IDE & OS metadata
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+desktop.ini
+__pycache__/
+*.pyc
